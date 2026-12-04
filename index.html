@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>ERROR — Access Denied | Educational Simulation</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Matrix binary rain background -->
+  <canvas id="matrix-canvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle CRT scanlines and red alert vignette -->
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="red-vignette" aria-hidden="true"></div>
+
+  <!-- Center ERROR overlay -->
+  <main class="error-screen" role="main" aria-live="polite">
+    <div class="alert-badge">
+      <span class="blink-dot" aria-hidden="true"></span>
+      <span>SYSTEM SECURITY ALERT</span>
+    </div>
+
+    <h1 class="glitch-title" id="glitch-title" data-text="ERROR">ERROR</h1>
+
+    <div class="status-lines">
+      <p class="status-primary">ACCESS DENIED</p>
+      <p class="status-secondary">INVALID LINK</p>
+    </div>
+
+    <p class="sim-context" id="sim-context" hidden></p>
+  </main>
+
+  <!-- Minimal, non-intrusive educational footer & link tester -->
+  <footer class="sim-footer">
+    <span class="sim-label">EDUCATIONAL SIMULATION &bull; NO DATA COLLECTED</span>
+    <button
+      type="button"
+      class="sim-toggle-btn"
+      id="toggle-links-btn"
+      aria-expanded="false"
+      aria-controls="demo-links-panel"
+    >
+      [ DEMO LINKS ]
+    </button>
+  </footer>
+
+  <aside
+    class="demo-links-panel"
+    id="demo-links-panel"
+    aria-label="Educational demo links"
+    hidden
+  >
+    <div class="panel-header">
+      <span>SIMULATED QUIZ LINKS (ALL REDIRECT TO ERROR)</span>
+      <button type="button" class="panel-close-btn" id="close-links-btn" aria-label="Close panel">
+        &times;
+      </button>
+    </div>
+    <ul class="demo-links-list">
+      <li>
+        <a href="./links/kahoot-example-join.html?pin=482910">
+          links/kahoot-example-join.html?pin=482910
+        </a>
+      </li>
+      <li>
+        <a href="./links/quiz-demo-challenge.html?challenge=demo-739104">
+          links/quiz-demo-challenge.html?challenge=demo-739104
+        </a>
+      </li>
+      <li>
+        <a href="./links/kahoot-example-quiz.html?quizId=edu-demo-01">
+          links/kahoot-example-quiz.html?quizId=edu-demo-01
+        </a>
+      </li>
+    </ul>
+  </aside>
+
+  <script src="./script.js"></script>
+</body>
+</html>
